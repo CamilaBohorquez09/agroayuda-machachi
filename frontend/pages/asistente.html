@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asistente Agrícola — AgroAyuda Machachi</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logo/logo.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../assets/logo/logo.svg" alt="Logo AgroAyuda Machachi">
+        <span class="brand-text">
+          <span class="brand-title">AgroAyuda Machachi</span>
+          <span class="brand-subtitle">Asistente agrícola inteligente</span>
+        </span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-links">☰</button>
+
+      <nav aria-label="Navegación principal">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./cultivos.html">Cultivos</a></li>
+          <li><a href="./analizador.html">Analizador</a></li>
+          <li><a href="./asistente.html" class="active">Asistente</a></li>
+          <li><a href="./recomendaciones.html">Recomendaciones</a></li>
+          <li><a href="./historial.html">Historial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Chat Educativo · Amazon Bedrock</span>
+        <h1>Asistente agrícola inteligente</h1>
+        <p class="lead">Escribe tus preguntas en lenguaje sencillo sobre cuidados, prevención de hongos, riego y manejo responsable de tus cultivos en Machachi.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card" style="margin-bottom: 1.25rem;">
+          <div class="grid-2" style="align-items: end;">
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label" for="asistente-cultivo">Contexto de cultivo (opcional)</label>
+              <select id="asistente-cultivo" class="form-select">
+                <option value="">Consulta general sobre cultivos</option>
+                <option value="papa">Papa (Solanum tuberosum)</option>
+                <option value="maiz">Maíz (Zea mays)</option>
+                <option value="brocoli">Brócoli (Brassica oleracea var. italica)</option>
+              </select>
+            </div>
+            <div class="alert alert-warning" style="margin:0;">
+              <strong>Aviso:</strong> El asistente brinda orientación preventiva y educativa; no receta químicos ni dosis sin evaluación de un técnico.
+            </div>
+          </div>
+        </div>
+
+        <div class="chat-shell">
+          <div id="chat-messages" class="chat-messages" aria-live="polite">
+            <div class="chat-bubble chat-bubble-bot">
+              ¡Hola! Soy el asistente agrícola de <strong>AgroAyuda Machachi</strong>. Puedes preguntarme sobre el cuidado de papa, maíz o brócoli, riego o prevención de enfermedades. ¿En qué te ayudo hoy?
+            </div>
+          </div>
+
+          <div class="chat-suggestions" aria-label="Preguntas frecuentes sugeridas">
+            <button type="button" class="chip" data-pregunta="¿Cómo debo cuidar mi cultivo de papa?">¿Cómo cuidar la papa?</button>
+            <button type="button" class="chip" data-pregunta="¿Por qué aparecen manchas en las hojas?">¿Por qué aparecen manchas en las hojas?</button>
+            <button type="button" class="chip" data-pregunta="¿Cómo puedo prevenir los hongos en clima húmedo?">¿Cómo prevenir hongos?</button>
+            <button type="button" class="chip" data-pregunta="¿Qué cuidados necesita el brócoli?">¿Qué cuidados necesita el brócoli?</button>
+            <button type="button" class="chip" data-pregunta="¿Cómo puedo proteger mi cultivo de maíz?">¿Cómo proteger el maíz?</button>
+          </div>
+
+          <form id="chat-form" class="chat-form" novalidate>
+            <label class="sr-only" for="chat-input">Escribe tu pregunta agrícola</label>
+            <input
+              id="chat-input"
+              class="form-control"
+              type="text"
+              maxlength="500"
+              placeholder="Escribe tu pregunta aquí (máx. 500 caracteres)..."
+              autocomplete="off"
+              required
+            >
+            <button id="chat-submit" class="btn btn-primary" type="submit">Enviar</button>
+          </form>
+        </div>
+
+        <div id="chat-error" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 AgroAyuda Machachi — Asistente impulsado por Amazon Bedrock.</span>
+        <span>Lenguaje claro y accesible para pequeños agricultores.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/main.js"></script>
+  <script type="module" src="../js/asistente.js"></script>
+</body>
+</html>
