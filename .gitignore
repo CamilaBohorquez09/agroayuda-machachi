@@ -1,0 +1,35 @@
+# Dependencias Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno y credenciales (NUNCA subir a Git)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+
+# AWS SAM y despliegues
+.aws-sam/
+samconfig.toml
+packaged.yaml
+
+# Archivos de pruebas y cobertura
+coverage/
+.nyc_output/
+
+# Logs temporales
+logs/
+*.log
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
