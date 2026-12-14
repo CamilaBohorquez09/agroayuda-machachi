@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historial de Análisis — AgroAyuda Machachi</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logo/logo.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../assets/logo/logo.svg" alt="Logo AgroAyuda Machachi">
+        <span class="brand-text">
+          <span class="brand-title">AgroAyuda Machachi</span>
+          <span class="brand-subtitle">Historial de análisis</span>
+        </span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-links">☰</button>
+
+      <nav aria-label="Navegación principal">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./cultivos.html">Cultivos</a></li>
+          <li><a href="./analizador.html">Analizador</a></li>
+          <li><a href="./asistente.html">Asistente</a></li>
+          <li><a href="./recomendaciones.html">Recomendaciones</a></li>
+          <li><a href="./historial.html" class="active">Historial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Sesión Anónima · DynamoDB + S3</span>
+        <h1>Historial de análisis realizados</h1>
+        <p class="lead">Consulta tus análisis anteriores realizados desde este dispositivo, sin necesidad de registrarte ni compartir datos personales.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:1.5rem;">
+          <div id="session-badge" class="badge badge-gray">Sesión local activa</div>
+          <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+            <button id="btn-actualizar-historial" class="btn btn-secondary btn-sm" type="button">Actualizar lista</button>
+            <a class="btn btn-primary btn-sm" href="./analizador.html">Nuevo análisis</a>
+          </div>
+        </div>
+
+        <div id="historial-status" aria-live="polite"></div>
+        <div id="historial-lista" style="display:flex; flex-direction:column; gap:1.25rem;"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 AgroAyuda Machachi — Fotografías protegidas mediante URLs temporales seguras.</span>
+        <span>Cantón Mejía, Pichincha, Ecuador.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/main.js"></script>
+  <script type="module" src="../js/historial.js"></script>
+</body>
+</html>
