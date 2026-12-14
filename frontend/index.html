@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroAyuda Machachi — Tecnología que protege tus cultivos</title>
+  <meta name="description" content="Plataforma web inteligente para ayudar a pequeños agricultores de Machachi a cuidar sus cultivos de papa, maíz y brócoli.">
+  <link rel="icon" type="image/svg+xml" href="./assets/logo/logo.svg">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="./index.html" aria-label="Inicio AgroAyuda Machachi">
+        <img class="brand-logo" src="./assets/logo/logo.svg" alt="Logo AgroAyuda Machachi">
+        <span class="brand-text">
+          <span class="brand-title">AgroAyuda Machachi</span>
+          <span class="brand-subtitle">Cantón Mejía · Pichincha, Ecuador</span>
+        </span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-links">☰</button>
+
+      <nav aria-label="Navegación principal">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="./index.html" class="active">Inicio</a></li>
+          <li><a href="./pages/cultivos.html">Cultivos</a></li>
+          <li><a href="./pages/analizador.html">Analizador</a></li>
+          <li><a href="./pages/asistente.html">Asistente</a></li>
+          <li><a href="./pages/recomendaciones.html">Recomendaciones</a></li>
+          <li><a href="./pages/historial.html">Historial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Presentación del proyecto -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="section-eyebrow">Impacto Social · Machachi, Ecuador</span>
+          <h1>Tecnología que protege tus cultivos y fortalece tu producción.</h1>
+          <p class="lead">
+            AgroAyuda Machachi acompaña a los pequeños agricultores del cantón Mejía con guías técnicas claras, análisis orientativo de fotografías de plantas mediante inteligencia artificial y un asistente agrícola en lenguaje sencillo.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./pages/analizador.html">
+              Analizar una planta con foto
+            </a>
+            <a class="btn btn-secondary" href="./pages/cultivos.html">
+              Ver catálogo de cultivos
+            </a>
+          </div>
+          <div class="alert alert-warning" role="note">
+            <strong>Uso responsable:</strong> Las orientaciones de inteligencia artificial son de apoyo inicial y no reemplazan el diagnóstico en campo de un técnico agrónomo.
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="./assets/images/hero-machachi.jpg" alt="Campos agrícolas verdes en Machachi con cultivos de clima andino">
+          <div class="hero-caption">
+            Orientación técnica para Papa, Maíz y Brócoli en el clima andino de Machachi (~2.900 m s. n. m.).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accesos rápidos a módulos principales -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-eyebrow">Herramientas disponibles</span>
+          <h2>¿Cómo te ayuda AgroAyuda hoy?</h2>
+          <p class="lead">Todo pensado para funcionar fácil y rápido desde tu teléfono celular o computadora, sin necesidad de registrarte.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card card-interactive">
+            <div class="card-icon">
+              <img src="./assets/icons/hoja.svg" alt="">
+            </div>
+            <h3>Catálogo de Cultivos</h3>
+            <p>Consulta cuidados básicos, riego, prevención y plagas comunes de papa, maíz y brócoli.</p>
+            <a class="btn btn-secondary btn-sm" href="./pages/cultivos.html">Explorar cultivos</a>
+          </article>
+
+          <article class="card card-interactive">
+            <div class="card-icon">
+              <img src="./assets/icons/camara.svg" alt="">
+            </div>
+            <h3>Analizador con Fotos</h3>
+            <p>Sube una fotografía clara de tu planta para recibir una orientación inicial de posibles síntomas y prevención.</p>
+            <a class="btn btn-primary btn-sm" href="./pages/analizador.html">Analizar cultivo</a>
+          </article>
+
+          <article class="card card-interactive">
+            <div class="card-icon">
+              <img src="./assets/icons/asistente.svg" alt="">
+            </div>
+            <h3>Asistente Agrícola</h3>
+            <p>Haz preguntas en español sencillo sobre riego, hongos, manchas en hojas y cuidados preventivos.</p>
+            <a class="btn btn-secondary btn-sm" href="./pages/asistente.html">Abrir chat</a>
+          </article>
+
+          <article class="card card-interactive">
+            <div class="card-icon">
+              <img src="./assets/icons/riego.svg" alt="">
+            </div>
+            <h3>Buenas Prácticas</h3>
+            <p>Guía práctica de prevención de enfermedades, riego responsable y cuidado sostenible del suelo.</p>
+            <a class="btn btn-secondary btn-sm" href="./pages/recomendaciones.html">Ver guía</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cultivos priorizados -->
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Primera versión (MVP)</span>
+          <h2>Cultivos locales priorizados en Machachi</h2>
+          <p class="lead">Enfocados en tres productos esenciales para la seguridad alimentaria y la economía familiar del cantón Mejía.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card crop-card card-interactive">
+            <img class="crop-card-img" src="./assets/images/papa.jpg" alt="Cultivo de papa en suelo andino">
+            <div class="crop-card-body">
+              <h3>Papa</h3>
+              <p class="crop-card-meta">Solanum tuberosum</p>
+              <p>Cultivo emblemático de la Sierra ecuatoriana. Revisa prevención contra lancha, aporque y riego equilibrado.</p>
+              <div class="crop-card-actions">
+                <a class="btn btn-primary btn-sm" href="./pages/cultivos.html?cultivo=papa">Ver ficha técnica</a>
+                <a class="btn btn-secondary btn-sm" href="./pages/analizador.html?cultivo=papa">Analizar foto</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card crop-card card-interactive">
+            <img class="crop-card-img" src="./assets/images/maiz.jpg" alt="Cultivo de maíz andino en crecimiento">
+            <div class="crop-card-body">
+              <h3>Maíz</h3>
+              <p class="crop-card-meta">Zea mays</p>
+              <p>Base de la alimentación andina. Consulta cuidados en floración, manejo del suelo y prevención de plagas.</p>
+              <div class="crop-card-actions">
+                <a class="btn btn-primary btn-sm" href="./pages/cultivos.html?cultivo=maiz">Ver ficha técnica</a>
+                <a class="btn btn-secondary btn-sm" href="./pages/analizador.html?cultivo=maiz">Analizar foto</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card crop-card card-interactive">
+            <img class="crop-card-img" src="./assets/images/brocoli.jpg" alt="Cabezas frescas de brócoli en parcela agrícola">
+            <div class="crop-card-body">
+              <h3>Brócoli</h3>
+              <p class="crop-card-meta">Brassica oleracea var. italica</p>
+              <p>Hortaliza de alta importancia en Pichincha. Conoce sus necesidades de drenaje, prevención de hongos y cuidado foliar.</p>
+              <div class="crop-card-actions">
+                <a class="btn btn-primary btn-sm" href="./pages/cultivos.html?cultivo=brocoli">Ver ficha técnica</a>
+                <a class="btn btn-secondary btn-sm" href="./pages/analizador.html?cultivo=brocoli">Analizar foto</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de impacto social -->
+    <section class="section">
+      <div class="container">
+        <div class="impact-box">
+          <div class="section-header">
+            <span class="badge badge-yellow">Impacto Social en Machachi</span>
+            <h2>Acercando la inteligencia artificial al campo ecuatoriano</h2>
+            <p>
+              Nuestro propósito es reducir la pérdida de cosechas por detección tardía de enfermedades y facilitar el acceso oportuno a buenas prácticas agrícolas, con un lenguaje cercano y respetuoso del trabajo del agricultor.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <div class="impact-stat">
+              <span class="impact-stat-value">Sin registro</span>
+              <p>Acceso inmediato desde cualquier celular sin contraseñas ni formularios largos.</p>
+            </div>
+            <div class="impact-stat">
+              <span class="impact-stat-value">100% en español</span>
+              <p>Explicaciones claras, organizadas y libres de tecnicismos innecesarios.</p>
+            </div>
+            <div class="impact-stat">
+              <span class="impact-stat-value">IA responsable</span>
+              <p>Prioriza prevención, señala incertidumbre y recomienda asesoría agronómica cuando hace falta.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>AgroAyuda Machachi</h3>
+          <p>Tecnología que protege tus cultivos y fortalece tu producción. Plataforma desarrollada con arquitectura serverless en Amazon Web Services.</p>
+        </div>
+        <div>
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="./pages/cultivos.html">Catálogo de cultivos</a></li>
+            <li><a href="./pages/analizador.html">Analizador de plantas</a></li>
+            <li><a href="./pages/asistente.html">Asistente agrícola</a></li>
+            <li><a href="./pages/recomendaciones.html">Recomendaciones</a></li>
+            <li><a href="./pages/historial.html">Historial de análisis</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Aviso técnico</h4>
+          <p>La información presentada es orientativa y se basa en guías agrícolas técnicas (INIAP / MAG Ecuador). Ante brotes severos, consulta a un técnico agrónomo local.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AgroAyuda Machachi — Cantón Mejía, Pichincha, Ecuador.</span>
+        <span>Impulsado por AWS Lambda, API Gateway, S3, DynamoDB, Bedrock y Amplify.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
