@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recomendaciones Agrícolas — AgroAyuda Machachi</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logo/logo.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../assets/logo/logo.svg" alt="Logo AgroAyuda Machachi">
+        <span class="brand-text">
+          <span class="brand-title">AgroAyuda Machachi</span>
+          <span class="brand-subtitle">Buenas prácticas agrícolas</span>
+        </span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-links">☰</button>
+
+      <nav aria-label="Navegación principal">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./cultivos.html">Cultivos</a></li>
+          <li><a href="./analizador.html">Analizador</a></li>
+          <li><a href="./asistente.html">Asistente</a></li>
+          <li><a href="./recomendaciones.html" class="active">Recomendaciones</a></li>
+          <li><a href="./historial.html">Historial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Guía Preventiva · Sierra Ecuatoriana</span>
+        <h1>Recomendaciones y buenas prácticas agrícolas</h1>
+        <p class="lead">Prácticas verificables y responsables para prevenir enfermedades, cuidar el suelo y optimizar el riego en la zona de Machachi.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filtrar recomendaciones por categoría">
+          <button type="button" class="filter-btn active" data-categoria="todas">Todas</button>
+          <button type="button" class="filter-btn" data-categoria="prevencion">Prevención de enfermedades</button>
+          <button type="button" class="filter-btn" data-categoria="cuidados">Cuidados generales</button>
+          <button type="button" class="filter-btn" data-categoria="manejo">Manejo responsable</button>
+          <button type="button" class="filter-btn" data-categoria="riego">Recomendaciones de riego</button>
+          <button type="button" class="filter-btn" data-categoria="bpa">Buenas prácticas agrícolas</button>
+        </div>
+
+        <div id="recomendaciones-grid" class="grid-2"></div>
+
+        <div class="alert alert-info" style="margin-top: 2rem;">
+          <strong>Referencias técnicas:</strong> Recomendaciones elaboradas con base en principios generales de Buenas Prácticas Agrícolas (BPA) de la FAO, Agrocalidad Ecuador e INIAP. Para planes específicos de fertilización o control fitosanitario, solicita asesoría de un ingeniero agrónomo local.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 AgroAyuda Machachi — Cantón Mejía, Pichincha, Ecuador.</span>
+        <span><a href="./asistente.html">¿Tienes dudas? Consulta al asistente</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/main.js"></script>
+  <script type="module" src="../js/recomendaciones.js"></script>
+</body>
+</html>
