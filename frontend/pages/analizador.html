@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analizador de Cultivos — AgroAyuda Machachi</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logo/logo.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../assets/logo/logo.svg" alt="Logo AgroAyuda Machachi">
+        <span class="brand-text">
+          <span class="brand-title">AgroAyuda Machachi</span>
+          <span class="brand-subtitle">Analizador de plantas con IA</span>
+        </span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-links">☰</button>
+
+      <nav aria-label="Navegación principal">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./cultivos.html">Cultivos</a></li>
+          <li><a href="./analizador.html" class="active">Analizador</a></li>
+          <li><a href="./asistente.html">Asistente</a></li>
+          <li><a href="./recomendaciones.html">Recomendaciones</a></li>
+          <li><a href="./historial.html">Historial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Inteligencia Artificial · Amazon Bedrock</span>
+        <h1>Analizador de fotografías de cultivos</h1>
+        <p class="lead">Selecciona tu cultivo, carga una foto clara de la hoja o planta afectada y recibe una orientación inicial sobre posibles problemas y medidas preventivas.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items: start;">
+        <!-- Formulario de carga -->
+        <div class="card">
+          <h2>1. Cargar fotografía de la planta</h2>
+
+          <div class="alert alert-warning" role="note">
+            <strong>Importante:</strong> Este análisis es <strong>orientativo</strong> y no constituye un diagnóstico agronómico definitivo. Toma la foto con buena luz natural y enfocando la zona afectada.
+          </div>
+
+          <form id="analizador-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="cultivo-select">Cultivo a analizar</label>
+              <select id="cultivo-select" class="form-select" required>
+                <option value="">-- Selecciona un cultivo --</option>
+                <option value="papa">Papa (Solanum tuberosum)</option>
+                <option value="maiz">Maíz (Zea mays)</option>
+                <option value="brocoli">Brócoli (Brassica oleracea var. italica)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="foto-input">Fotografía de la planta</label>
+              <div id="upload-zone" class="upload-zone" tabindex="0" role="button" aria-label="Seleccionar o arrastrar fotografía de la planta">
+                <p style="margin:0 0 0.5rem; font-weight:700; color: var(--color-primary);">
+                  Toca aquí para elegir una foto o arrástrala
+                </p>
+                <p style="margin:0; font-size:0.9rem; color: var(--color-text-muted);">
+                  Formatos permitidos: JPG, PNG o WebP · Tamaño máximo: 5 MB
+                </p>
+              </div>
+              <input id="foto-input" type="file" accept="image/jpeg,image/png,image/webp" class="sr-only">
+            </div>
+
+            <div id="preview-box" class="preview-box hidden">
+              <img id="preview-img" src="" alt="Vista previa de la planta seleccionada">
+              <div class="preview-meta">
+                <span id="preview-info"></span>
+                <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                  <button id="btn-cambiar-foto" class="btn btn-secondary btn-sm" type="button">Cambiar foto</button>
+                  <button id="btn-eliminar-foto" class="btn btn-danger-outline btn-sm" type="button">Eliminar foto</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="form-feedback" aria-live="polite"></div>
+
+            <div style="margin-top: 1.25rem;">
+              <button id="btn-analizar" class="btn btn-primary" type="submit" style="width:100%;" disabled>
+                Analizar cultivo
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Panel de resultados -->
+        <div class="card">
+          <h2>2. Resultado orientativo</h2>
+          <div id="resultado-contenedor" aria-live="polite">
+            <div class="alert alert-info">
+              Cuando selecciones un cultivo y presiones <strong>"Analizar cultivo"</strong>, aquí verás los síntomas detectados, el nivel de confianza, las recomendaciones preventivas y las advertencias técnicas.
+            </div>
+            <h3>Consejos para una buena fotografía</h3>
+            <ul class="detail-list">
+              <li>Fotografía con luz del día, evitando sombras fuertes o flash directo.</li>
+              <li>Acerca la cámara a las hojas, tallos o frutos donde notas manchas o daños.</li>
+              <li>Asegúrate de que la imagen no salga movida ni borrosa.</li>
+              <li>Incluye una hoja afectada y, si es posible, parte del follaje sano para comparar.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 AgroAyuda Machachi — Análisis orientativo con Amazon Bedrock y S3 privado.</span>
+        <span><a href="./historial.html">Ver mi historial de análisis</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/main.js"></script>
+  <script type="module" src="../js/analizador.js"></script>
+</body>
+</html>
