@@ -1,0 +1,19 @@
+{
+  "name": "agroayuda-machachi-backend",
+  "version": "1.0.0",
+  "description": "Backend serverless en Node.js para AgroAyuda Machachi con AWS Lambda, API Gateway, Bedrock, S3 y DynamoDB.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.750.0",
+    "@aws-sdk/client-dynamodb": "^3.750.0",
+    "@aws-sdk/client-s3": "^3.750.0",
+    "@aws-sdk/lib-dynamodb": "^3.750.0",
+    "@aws-sdk/s3-request-presigner": "^3.750.0"
+  }
+}
