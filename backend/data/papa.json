@@ -1,0 +1,62 @@
+{
+  "cultivoId": "papa",
+  "nombre": "Papa",
+  "nombreCientifico": "Solanum tuberosum",
+  "imagen": "../assets/images/papa.jpg",
+  "descripcion": "Cultivo fundamental de la Sierra ecuatoriana y principal sustento de muchas familias agricultoras en Machachi. Se adapta bien a los suelos volcánicos andinos y requiere monitoreo constante frente a enfermedades favorecidas por la humedad y neblina.",
+  "condicionesCrecimiento": [
+    "Altitud óptima en la Sierra ecuatoriana: entre 2.400 y 3.400 m s. n. m. (Machachi se ubica alrededor de 2.900 m s. n. m.).",
+    "Temperatura fresca ideal entre 12 °C y 18 °C; sensible a heladas severas en etapas tempranas.",
+    "Suelos sueltos, profundos, ricos en materia orgánica y con excelente drenaje (pH ligeramente ácido entre 5,5 y 6,5).",
+    "Ciclo aproximado de 4 a 6 meses según la variedad cultivada (por ejemplo, Superchola o INIAP-Fripapa)."
+  ],
+  "cuidadosBasicos": [
+    "Preparar el suelo con labranza adecuada e incorporar abono orgánico bien descompuesto antes de la siembra.",
+    "Utilizar tubérculo-semilla sano, preferiblemente certificado o seleccionado de plantas vigorosas sin síntomas.",
+    "Realizar deshierbas y aporques oportunos (medio aporque y aporque definitivo) para proteger los tubérculos de la luz solar y plagas.",
+    "Mantener una adecuada distancia entre surcos para facilitar la ventilación entre plantas."
+  ],
+  "riego": [
+    "Mantener humedad uniforme en el suelo, especialmente desde el inicio de la tuberización hasta el llenado de los tubérculos.",
+    "Evitar el exceso de agua y el encharcamiento, ya que favorecen pudriciones y enfermedades fúngicas.",
+    "Regar preferiblemente temprano en la mañana para que el follaje se seque rápidamente con el sol.",
+    "Reducir el riego en las últimas semanas previas a la cosecha para mejorar la firmeza de la piel del tubérculo."
+  ],
+  "recomendacionesPreventivas": [
+    "Rotar cultivos cada ciclo (por ejemplo, alternar papa con maíz, pastos o leguminosas como haba o arveja) para reducir plagas y hongos del suelo.",
+    "Inspeccionar el follaje al menos dos veces por semana, sobre todo tras lluvias continuas o neblinas densas.",
+    "Retirar y eliminar adecuadamente restos de cosecha y plantas voluntarias ('papas huachas') que conservan inóculo de enfermedades.",
+    "Consultar con un técnico agrónomo o el INIAP/MAG antes de aplicar cualquier producto fitosanitario."
+  ],
+  "enfermedadesYPlagas": [
+    {
+      "nombre": "Lancha o Tizón tardío (Phytophthora infestans)",
+      "tipo": "Enfermedad (Oomiceto / tipo hongo)",
+      "sintomas": "Manchas oscuras de aspecto húmedo en los bordes o puntas de las hojas; en ambiente húmedo aparece un polvillo blanquecino en el envés. Puede avanzar rápidamente y secar el follaje.",
+      "prevencion": "Usar semilla sana, variedades tolerantes, evitar exceso de humedad foliar, mantener buena ventilación entre surcos y monitorear tras días nublados o lluviosos."
+    },
+    {
+      "nombre": "Polilla de la papa (Tecia solanivora / Phthorimaea operculella)",
+      "tipo": "Plaga (Insecto)",
+      "sintomas": "Galerías o túneles internos en los tubérculos con presencia de larvas y excrementos oscuros, tanto en campo como en bodega.",
+      "prevencion": "Realizar un aporque alto y oportuno para cubrir bien los tubérculos, evitar grietas en el suelo, cosechar a tiempo y almacenar en lugares limpios y ventilados."
+    },
+    {
+      "nombre": "Gusano blanco de la papa (Premnotrypes vorax)",
+      "tipo": "Plaga (Insecto del suelo)",
+      "sintomas": "Perforaciones y galerías superficiales e internas en los tubérculos que reducen su calidad comercial.",
+      "prevencion": "Practicar rotación de cultivos, preparación oportuna del suelo, recolección de restos de cosecha y uso de trampas de monitoreo recomendadas por técnicos locales."
+    },
+    {
+      "nombre": "Punta morada y complejos transmitidos por paratrioza",
+      "tipo": "Problema fitosanitario",
+      "sintomas": "Enrollamiento de hojas superiores, coloración amarillenta o morada en los brotes y disminución del tamaño de los tubérculos.",
+      "prevencion": "Usar semilla certificada, eliminar malezas hospederas en los bordes del lote y monitorear insectos vectores desde la emergencia del cultivo."
+    }
+  ],
+  "fuentesTecnicas": [
+    "INIAP Ecuador — Manual del cultivo de papa para la Sierra ecuatoriana",
+    "MAG Ecuador — Guías de Buenas Prácticas Agrícolas",
+    "CIP (Centro Internacional de la Papa) — Manejo integrado de plagas y enfermedades"
+  ]
+}

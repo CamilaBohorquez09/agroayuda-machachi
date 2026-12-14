@@ -1,0 +1,62 @@
+{
+  "cultivoId": "maiz",
+  "nombre": "Maíz",
+  "nombreCientifico": "Zea mays",
+  "imagen": "../assets/images/maiz.jpg",
+  "descripcion": "Cultivo tradicional de gran valor alimentario y cultural en el cantón Mejía. En la Sierra se cultiva principalmente maíz suave de altura (choclo y grano seco), el cual también aporta excelente rotación agrícola junto con la papa y hortalizas.",
+  "condicionesCrecimiento": [
+    "Altitud adecuada para variedades andinas de altura: entre 2.200 y 3.000 m s. n. m.",
+    "Temperaturas frescas a templadas (12 °C a 20 °C); las heladas fuertes pueden dañar plantas jóvenes o la etapa de floración.",
+    "Suelos francos, profundos, fértiles y con buen drenaje; pH recomendable entre 5,8 y 7,0.",
+    "Ciclo de 6 a 8 meses en la Sierra ecuatoriana, dependiendo de si se cosecha en choclo o en grano seco."
+  ],
+  "cuidadosBasicos": [
+    "Seleccionar semilla sana, uniforme y adaptada a las condiciones de altura de Pichincha.",
+    "Mantener el lote libre de malezas especialmente durante los primeros 40 a 50 días después de la siembra.",
+    "Realizar el aporque cuando las plantas alcancen unos 30 a 40 cm de altura para fortalecer el anclaje de las raíces y evitar el volcamiento (acame) por el viento.",
+    "Asociar o rotar con leguminosas (como fréjol o haba) cuando sea viable para mejorar la fertilidad natural del suelo."
+  ],
+  "riego": [
+    "El maíz requiere buena disponibilidad de humedad en la germinación, el crecimiento vegetativo rápido y sobre todo en la floración y llenado de mazorca.",
+    "Un déficit de agua durante la floración reduce la polinización y deja mazorcas con granos incompletos.",
+    "Evitar acumulación prolongada de agua al pie del tallo para prevenir pudriciones radiculares.",
+    "Suspender el riego cuando el grano alcanza madurez fisiológica si se destina a cosecha en seco."
+  ],
+  "recomendacionesPreventivas": [
+    "Rotar el terreno y evitar siembras continuas en parcelas con historial de pudriciones o gusanos del suelo.",
+    "Revisar periódicamente el cogollo de las plantas jóvenes para detectar daños tempranos de larvas.",
+    "Evitar heridas mecánicas innecesarias durante las labores culturales que faciliten la entrada de hongos.",
+    "Secar y almacenar las mazorcas en lugares secos, ventilados y limpios para prevenir hongos de postcosecha."
+  ],
+  "enfermedadesYPlagas": [
+    {
+      "nombre": "Gusano cogollero (Spodoptera frugiperda)",
+      "tipo": "Plaga (Insecto)",
+      "sintomas": "Perforaciones irregulares en las hojas jóvenes y presencia de aserrín o excremento húmedo dentro del cogollo de la planta.",
+      "prevencion": "Monitorear desde las primeras semanas, mantener el cultivo bien nutrido y consultar con un técnico sobre opciones de manejo integrado y control biológico."
+    },
+    {
+      "nombre": "Roya del maíz (Puccinia sorghi)",
+      "tipo": "Enfermedad (Hongo)",
+      "sintomas": "Pequeñas pústulas o puntitos de color café rojizo o anaranjado en ambas caras de las hojas que desprenden un polvillo al frotarlas.",
+      "prevencion": "Utilizar variedades adaptadas y tolerantes recomendadas por el INIAP, evitar exceso de densidad de siembra y mantener buena nutrición."
+    },
+    {
+      "nombre": "Mancha foliar / Tizón foliar (Exserohilum turcicum)",
+      "tipo": "Enfermedad (Hongo)",
+      "sintomas": "Manchas alargadas de color gris verdoso a café claro en las hojas inferiores que pueden extenderse hacia arriba en climas húmedos.",
+      "prevencion": "Rotación de cultivos, manejo adecuado de residuos de cosecha y selección de semilla sana tolerante."
+    },
+    {
+      "nombre": "Gusano de la mazorca (Helicoverpa zea)",
+      "tipo": "Plaga (Insecto)",
+      "sintomas": "Daños en los pelos del choclo y granos mordidos en la punta de la mazorca, lo que puede facilitar pudriciones secundarias.",
+      "prevencion": "Usar variedades con buena cobertura de brácteas (hojas que cubren la mazorca), siembra oportuna y monitoreo durante la floración."
+    }
+  ],
+  "fuentesTecnicas": [
+    "INIAP Ecuador — Guía técnica del cultivo de maíz suave de altura",
+    "FAO — Manejo integrado de plagas y buenas prácticas en maíz",
+    "MAG Ecuador — Recomendaciones técnicas para la Sierra centro-norte"
+  ]
+}

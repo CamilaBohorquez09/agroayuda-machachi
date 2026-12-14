@@ -1,0 +1,62 @@
+{
+  "cultivoId": "brocoli",
+  "nombre": "Brócoli",
+  "nombreCientifico": "Brassica oleracea var. italica",
+  "imagen": "../assets/images/brocoli.jpg",
+  "descripcion": "Hortaliza de alta importancia económica en el cantón Mejía y la provincia de Pichincha. El clima fresco de Machachi es ideal para producir pellas compactas y de buen color, siempre que se cuide el drenaje, el pH del suelo y la prevención de hongos.",
+  "condicionesCrecimiento": [
+    "Altitud óptima en la Sierra ecuatoriana: entre 2.400 y 3.200 m s. n. m.",
+    "Temperatura fresca ideal entre 12 °C y 18 °C; temperaturas muy altas aflojan la cabeza (pella) y aceleran la floración.",
+    "Suelos fértiles, ricos en materia orgánica, bien drenados y con pH cercano a neutro (6,2 a 7,0) para reducir el riesgo de hernia de las crucíferas.",
+    "Ciclo relativamente corto: alrededor de 75 a 100 días desde el trasplante hasta la cosecha."
+  ],
+  "cuidadosBasicos": [
+    "Utilizar plántulas sanas provenientes de viveros confiables, con raíces blancas y sin engrosamientos anormales.",
+    "Preparar camas o surcos elevados para garantizar un drenaje adecuado frente a lluvias intensas.",
+    "Mantener nutrición equilibrada (incluyendo micronutrientes como boro y calcio según análisis de suelo) para evitar tallos huecos o deformaciones.",
+    "Cosechar en horas frescas de la mañana cuando la pella esté firme, compacta y antes de que los botones florales se abran."
+  ],
+  "riego": [
+    "Requiere humedad constante pero moderada durante todo el ciclo, especialmente al trasplante y durante la formación de la pella.",
+    "Evitar el riego por aspersión en horas de la tarde o noche, ya que el agua retenida en la pella favorece pudriciones bacterianas y fúngicas.",
+    "Utilizar agua limpia de riego para asegurar la inocuidad alimentaria de la hortaliza.",
+    "Asegurar drenaje rápido en los surcos para impedir encharcamientos que debilitan las raíces."
+  ],
+  "recomendacionesPreventivas": [
+    "Rotar con cultivos que NO pertenezcan a la familia de las crucíferas (evitar sembrar seguido después de col, coliflor o nabo) durante al menos 2 a 3 ciclos.",
+    "Controlar el pH del suelo cuando sea demasiado ácido y desinfectar calzado y herramientas entre lotes.",
+    "Monitorear regularmente el envés de las hojas para detectar tempranamente pulgones, larvas o manchas húmedas.",
+    "Cumplir estrictamente las Buenas Prácticas Agrícolas (BPA) en agua, higiene de cosecha y asesoría técnica."
+  ],
+  "enfermedadesYPlagas": [
+    {
+      "nombre": "Hernia de las crucíferas (Plasmodiophora brassicae)",
+      "tipo": "Enfermedad del suelo",
+      "sintomas": "Marchitez de las plantas durante las horas de sol, crecimiento lento y raíces muy hinchadas o deformadas en forma de agallas.",
+      "prevencion": "Usar plántulas certificadas libres del patógeno, mejorar drenaje, mantener pH cercano a 6,8-7,0 bajo guía técnica y rotar con cultivos no crucíferos."
+    },
+    {
+      "nombre": "Mildiu velloso (Hyaloperonospora parasitica)",
+      "tipo": "Enfermedad (Oomiceto / tipo hongo)",
+      "sintomas": "Manchas amarillentas angulares en la parte superior de la hoja con un vello blanquecino o grisáceo en la parte inferior, especialmente en días húmedos y fríos.",
+      "prevencion": "Evitar exceso de densidad de siembra, regar temprano en la mañana, mantener buena aireación y retirar residuos enfermos."
+    },
+    {
+      "nombre": "Polilla dorso de diamante (Plutella xylostella)",
+      "tipo": "Plaga (Insecto)",
+      "sintomas": "Pequeñas larvas verdes en el envés de las hojas que raspan el tejido dejando 'ventanas' translúcidas o pequeños agujeros.",
+      "prevencion": "Monitoreo semanal, eliminación de malezas crucíferas cercanas y manejo integrado supervisado por un técnico agrónomo."
+    },
+    {
+      "nombre": "Pulgones o áfidos (Brevicoryne brassicae)",
+      "tipo": "Plaga (Insecto)",
+      "sintomas": "Colonias de pequeños insectos gris-verdosos cubiertos de polvo ceroso en hojas tiernas y pellas, provocando enrollamiento y debilitamiento.",
+      "prevencion": "Favorecer enemigos naturales, eliminar restos de cultivos anteriores y revisar brotes tiernos de forma temprana."
+    }
+  ],
+  "fuentesTecnicas": [
+    "INIAP Ecuador — Guía de manejo agronómico de hortalizas de clima frío",
+    "Agrocalidad Ecuador — Manual de Buenas Prácticas Agrícolas para hortalizas",
+    "FAO — Producción sostenible de brócoli y crucíferas"
+  ]
+}
